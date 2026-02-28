@@ -1,0 +1,43 @@
+body{
+    text-align: center;
+    margin:100px auto 100px auto;
+    padding-bottom: 40px;
+    padding-top: 40px;
+    justify-content:center;
+    align-items: center;
+    background-image:url('./images/mt\ rwe.jpg');
+    background-size: cover;
+    background-repeat:no-repeat;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+h1{
+   margin-top: auto;
+    margin-bottom: auto; 
+}
+p{
+    font-weight: bolder;
+}
+
+#increment-btn {
+    background: rgb(248, 26, 26);
+    border: 2px solid rgb(248, 26, 26);;
+    border-radius:9px ;
+    width:125px ;
+    height:35px ;
+    font-weight: bolder;
+    color: antiquewhite;
+}
+
+#save-btn {
+    margin-top:10px ;
+    background: rgb(54, 153, 15);
+    border: 2px solid rgb(54, 153, 15);
+    border-radius:9px ;
+    width:125px ;
+    height:35px ;
+    font-weight: bolder;
+    color: antiquewhite;
+}
